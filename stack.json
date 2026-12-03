@@ -1,21 +1,8 @@
 [
   { "name": "Verilog", "category": "HDL", "theme": "orange", "pose": "biscuits" },
   { "name": "SystemVerilog", "category": "HDL", "theme": "orange", "pose": "purr" },
-  { "name": "RTL Design", "category": "HDL", "theme": "orange", "pose": "twitch" },
   { "name": "Python", "category": "PROG", "theme": "cyan", "pose": "lick" },
-
   { "name": "C", "category": "PROG", "theme": "steel", "pose": "twitch" },
   { "name": "C++", "category": "PROG", "theme": "steel", "pose": "biscuits" },
-  { "name": "Vivado", "category": "EDA", "theme": "cyan", "pose": "purr" },
-  { "name": "Yosys", "category": "EDA", "theme": "cyan", "pose": "biscuits" },
-
-  { "name": "OpenLane", "category": "EDA", "theme": "cyan", "pose": "twitch" },
-  { "name": "Sky130", "category": "PDK", "theme": "orange", "pose": "purr" },
-  { "name": "Cocotb", "category": "VERIF", "theme": "cyan", "pose": "lick" },
-  { "name": "Linux", "category": "ENV", "theme": "steel", "pose": "twitch", "easter_egg": "arch btw" },
-
-  { "name": "Git", "category": "ENV", "theme": "orange", "pose": "biscuits" },
-  { "name": "Bash", "category": "ENV", "theme": "cyan", "pose": "purr" },
-  { "name": "SVA", "category": "EXPLORE", "theme": "orange", "pose": "purr" },
-  { "name": "PyUVM", "category": "EXPLORE", "theme": "cyan", "pose": "lick" }
+  { "name": "Bash", "category": "SHELL", "theme": "cyan", "pose": "purr", "easter_egg": "arch btw" }
 ]

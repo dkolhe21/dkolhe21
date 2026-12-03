@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate assets/banner/silicon-stack-cats.svg from stack.json.
 
-Add any new language, EDA tool, or skill to stack.json and re-run this script
-to automatically expand the animated cat grid.
+Keeps a clean, spacious 3-column layout of language cats that expands
+automatically as new languages are added to stack.json.
 """
 
 from __future__ import annotations
@@ -48,7 +48,7 @@ def render_cat_pose(pose: str, theme: dict) -> str:
         paws = f'<g class="pawLick"><ellipse cx="33" cy="44" rx="3" ry="2.2" fill="{stroke}"/></g>'
     elif pose == "purr":
         body_class = ' class="purrBody"'
-        extra_anim = '<text class="purrWave" x="4" y="15" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6">~purr</text>'
+        extra_anim = '<text class="purrWave" x="39" y="13" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6.5">~purr</text>'
     else:  # twitch
         paws = f'<path class="tail" d="M 39 42 C 45 41, 46 33, 42 30" fill="none" stroke="{fur}" stroke-width="3.2" stroke-linecap="round"/>'
 
@@ -66,13 +66,13 @@ def render_cat_pose(pose: str, theme: dict) -> str:
 
 
 def render_grid(items: list[dict]) -> str:
-    cols = 4
-    card_w = 200
-    card_h = 62
-    gap_x = 12
-    gap_y = 12
-    pad_x = 14
-    pad_y = 14
+    cols = 3
+    card_w = 266
+    card_h = 76
+    gap_x = 16
+    gap_y = 16
+    pad_x = 18
+    pad_y = 18
 
     rows = max(1, math.ceil(len(items) / cols))
     total_w = pad_x * 2 + cols * card_w + (cols - 1) * gap_x
@@ -89,25 +89,25 @@ def render_grid(items: list[dict]) -> str:
         cat_svg = render_cat_pose(pose, theme)
         egg = item.get("easter_egg")
         egg_svg = (
-            f'<text x="192" y="54" text-anchor="end" fill="#2A4059" font-size="7.5" class="mono">{egg}</text>'
+            f'<text x="{card_w - 12}" y="{card_h - 10}" text-anchor="end" fill="#2A4059" font-size="8" class="mono">{egg}</text>'
             if egg
             else ""
         )
 
         cards_svg.append(
             f"""  <g transform="translate({x}, {y})">
-    <rect width="{card_w}" height="{card_h}" rx="10" fill="#0D1520" stroke="{theme['border']}" stroke-opacity="0.55" stroke-width="1.2"/>
-    <g transform="translate(6, 5)">
+    <rect width="{card_w}" height="{card_h}" rx="12" fill="#0D1520" stroke="{theme['border']}" stroke-opacity="0.55" stroke-width="1.3"/>
+    <g transform="translate(12, 10) scale(1.12)">
       {cat_svg}
     </g>
-    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">{item['name']}</text>
-    <rect x="64" y="35" width="56" height="15" rx="4" fill="{theme['pill_bg']}" stroke="{theme['border']}" stroke-opacity="0.45" stroke-width="0.8"/>
-    <text x="92" y="45.5" text-anchor="middle" fill="{theme['text']}" font-size="8.5" font-weight="700" class="mono">{item['category']}</text>
+    <text x="84" y="34" fill="#E8EDF4" font-size="15.5" font-weight="700" class="sans">{item['name']}</text>
+    <rect x="84" y="43" width="60" height="17" rx="4.5" fill="{theme['pill_bg']}" stroke="{theme['border']}" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="114" y="55" text-anchor="middle" fill="{theme['text']}" font-size="9.5" font-weight="700" class="mono">{item['category']}</text>
     {egg_svg}
   </g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {total_w} {total_h}" width="{total_w}" height="{total_h}" role="img" aria-label="Silicon Stack and EDA Toolchain animated cat grid ({len(items)} tools)">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {total_w} {total_h}" width="{total_w}" height="{total_h}" role="img" aria-label="Silicon Languages animated cat grid ({len(items)} languages)">
   <defs>
     <style>
       .mono {{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }}
@@ -143,7 +143,7 @@ def main() -> None:
     out = root / "assets" / "banner" / "silicon-stack-cats.svg"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(svg, encoding="utf-8")
-    print(f"Generated {out} with {len(items)} animated stack cats")
+    print(f"Generated {out} with {len(items)} animated language cats")
 
 
 if __name__ == "__main__":

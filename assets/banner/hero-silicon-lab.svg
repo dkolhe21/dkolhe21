@@ -55,30 +55,24 @@
   <circle cx="170" cy="160" r="145" fill="url(#coreHalo)"/>
   <circle cx="910" cy="168" r="130" fill="url(#catAura)"/>
 
-  <!-- Background PCB / Silicon Traces radiating OUT from the chip -->
-  <g stroke="#1E354E" stroke-width="1.5" fill="none" stroke-linecap="round">
-    <path d="M 162 70 V 45 H 520 L 545 70 H 780"/>
-    <path d="M 252 138 H 280 L 305 112 H 420"/>
-    <path d="M 252 186 H 290 L 320 275 H 640 L 665 250 H 830"/>
-    <path d="M 72 138 H 40 L 20 118"/>
-    <path d="M 72 186 H 40 L 20 206"/>
+  <!-- Outward Left/Top/Bottom CPU Pin Traces -->
+  <g stroke="#1E354E" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 116 70 V 45 H 82 L 64 16"/>
+    <path d="M 72 138 H 48 L 32 108 H 18"/>
+    <path d="M 72 186 H 44 L 24 235 L 8 275"/>
+    <path d="M 140 250 V 275 L 154 295 V 314"/>
   </g>
-
-  <!-- Animated Signal Packets flowing OUT from the chip pins -->
-  <circle r="3" fill="#55DDF5">
-    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 162 70 V 45 H 520 L 545 70 H 780"/>
+  <circle r="2.5" fill="#55DDF5">
+    <animateMotion dur="2.3s" repeatCount="indefinite" path="M 116 70 V 45 H 82 L 64 16"/>
   </circle>
-  <circle r="2.8" fill="#FF9B42">
-    <animateMotion dur="4.8s" repeatCount="indefinite" path="M 252 186 H 290 L 320 275 H 640 L 665 250 H 830"/>
+  <circle r="2.5" fill="#FF9B42">
+    <animateMotion dur="2.1s" repeatCount="indefinite" path="M 72 138 H 48 L 32 108 H 18"/>
   </circle>
-  <circle r="2.6" fill="#55DDF5">
-    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 252 138 H 280 L 305 112 H 420"/>
+  <circle r="2.5" fill="#55DDF5">
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M 72 186 H 44 L 24 235 L 8 275"/>
   </circle>
-  <circle r="2.6" fill="#FF9B42">
-    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 72 138 H 40 L 20 118"/>
-  </circle>
-  <circle r="2.6" fill="#55DDF5">
-    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 72 186 H 40 L 20 206"/>
+  <circle r="2.5" fill="#FF9B42">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 140 250 V 275 L 154 295 V 314"/>
   </circle>
 
   <!-- Left Silicon Die / Processor Core -->
@@ -112,18 +106,26 @@
     <circle cx="12" cy="12" r="3" fill="#FF9B42"/>
   </g>
 
-  <!-- Single CPU-to-Cat Silicon Pipeline Bus (root coordinates) -->
-  <path d="M 252 210 H 274 V 269 H 780 L 820 158 H 917" fill="none" stroke="#1E354E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle r="3.6" fill="#55DDF5">
-    <animateMotion dur="4.4s" repeatCount="indefinite" path="M 252 210 H 274 V 269 H 780 L 820 158 H 917"/>
+  <!-- 3 CPU-to-Cat-Mouth Routes matching user sketch -->
+  <g stroke="#1E354E" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Route: CPU top pin -> above text -> down into cat mouth -->
+    <path d="M 212 70 V 45 H 520 L 545 70 H 810 L 840 158 H 917"/>
+    <!-- Middle Route: CPU mid pin -> through HARDWARE + AI ENGINEER -> cat mouth -->
+    <path d="M 252 183 H 805 L 828 158 H 917"/>
+    <!-- Bottom Route: CPU low pin -> through 4 glowing/scaling pills -> cat mouth -->
+    <path d="M 252 210 H 274 V 269 H 795 L 835 158 H 917"/>
+  </g>
+  <circle r="3.2" fill="#55DDF5">
+    <animateMotion dur="4.4s" repeatCount="indefinite" path="M 212 70 V 45 H 520 L 545 70 H 810 L 840 158 H 917"/>
     <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.95;0.985;1" dur="4.4s" repeatCount="indefinite"/>
   </circle>
-
-  <!-- Second Route: HARDWARE + AI ENGINEER // @dkolhe21 -> Cat Collar Core -->
-  <path d="M 738 183 H 842 L 860 175 H 886" fill="none" stroke="#1E354E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle r="2.6" fill="#FF9B42">
-    <animateMotion dur="3.0s" repeatCount="indefinite" path="M 738 183 H 842 L 860 175 H 886"/>
-    <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.92;1" dur="3.0s" repeatCount="indefinite"/>
+  <circle r="3.0" fill="#FF9B42">
+    <animateMotion dur="4.4s" repeatCount="indefinite" path="M 252 183 H 805 L 828 158 H 917"/>
+    <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.95;0.985;1" dur="4.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3.5" fill="#55DDF5">
+    <animateMotion dur="4.4s" repeatCount="indefinite" path="M 252 210 H 274 V 269 H 795 L 835 158 H 917"/>
+    <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.95;0.985;1" dur="4.4s" repeatCount="indefinite"/>
   </circle>
 
   <!-- Center Identity Typography -->

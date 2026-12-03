@@ -39,7 +39,7 @@ I enjoy working at the intersection of **computer architecture**, **digital desi
         <li><strong>Ongoing Study &amp; Direction:</strong> Parametric N×N mesh scaling, 4×4 mesh evaluation, MESI cache-coherence protocol study, and write-back vs. write-through policy exploration</li>
       </ul>
       <p>
-        <em>Repository link pending — placeholder until public repo URL is assigned.</em>
+        <a href="https://github.com/dkolhe21/cdac_project"><strong>→ View Repository (dkolhe21/cdac_project)</strong></a>
       </p>
     </td>
   </tr>

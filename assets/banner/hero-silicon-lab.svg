@@ -112,8 +112,8 @@
     <path d="M 212 70 V 45 H 520 L 545 70 H 810 L 840 158 H 917"/>
     <!-- Middle Route: CPU mid pin -> through HARDWARE + AI ENGINEER -> cat mouth -->
     <path d="M 252 183 H 805 L 828 158 H 917"/>
-    <!-- Bottom Route: CPU low pin -> through 4 glowing/scaling pills -> cat mouth -->
-    <path d="M 252 210 H 274 V 269 H 795 L 835 158 H 917"/>
+    <!-- Bottom Route: CPU low pin -> BELOW the 4 pills (y=288) -> cat mouth -->
+    <path d="M 252 210 H 274 V 288 H 795 L 835 158 H 917"/>
   </g>
   <circle r="3.2" fill="#55DDF5">
     <animateMotion dur="4.4s" repeatCount="indefinite" path="M 212 70 V 45 H 520 L 545 70 H 810 L 840 158 H 917"/>
@@ -124,7 +124,7 @@
     <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.95;0.985;1" dur="4.4s" repeatCount="indefinite"/>
   </circle>
   <circle r="3.5" fill="#55DDF5">
-    <animateMotion dur="4.4s" repeatCount="indefinite" path="M 252 210 H 274 V 269 H 795 L 835 158 H 917"/>
+    <animateMotion dur="4.4s" repeatCount="indefinite" path="M 252 210 H 274 V 288 H 795 L 835 158 H 917"/>
     <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.95;0.985;1" dur="4.4s" repeatCount="indefinite"/>
   </circle>
 
@@ -135,7 +135,10 @@
     <text x="27" y="16" fill="#55DDF5" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">SILICON × INTELLIGENCE</text>
 
     <text x="0" y="72" fill="#E8EDF4" font-size="42" font-weight="800" letter-spacing="-0.5" class="sans">Durgesh Kolhe</text>
-    <text x="0" y="102" fill="#FF9B42" font-size="16" font-weight="700" letter-spacing="1.2" class="mono">HARDWARE + AI ENGINEER  //  @dkolhe21</text>
+    <text x="0" y="102" fill="#FF9B42" font-size="16" font-weight="700" letter-spacing="1.2" class="mono">
+      HARDWARE + AI ENGINEER  //  @dkolhe21
+      <animate attributeName="fill" values="#FF9B42;#FFD9A8;#FF9B42;#FF9B42" keyTimes="0;0.38;0.68;1" dur="4.4s" repeatCount="indefinite"/>
+    </text>
 
     <!-- Terminal tagline box -->
     <rect x="0" y="120" width="468" height="36" rx="8" fill="#090D14" stroke="#1E324A" stroke-width="1.2"/>
@@ -143,51 +146,31 @@
       <tspan fill="#55DDF5">$</tspan> Building intelligence into silicon.<tspan fill="#FF9B42" class="cursor-blink">_</tspan>
     </text>
 
-    <!-- Sub-tags (glow + scale up as pipeline bit passes through) -->
+    <!-- Sub-tags: normal position, glow only when bit passes below each pill -->
     <g transform="translate(0, 172)" class="mono" font-size="11">
-      <g transform="translate(48, 11)">
-        <g>
-          <animateTransform attributeName="transform" type="scale" values="1;1.08;1;1" keyTimes="0;0.19;0.27;1" dur="4.4s" repeatCount="indefinite"/>
-          <rect x="-48" y="-11" width="96" height="22" rx="5" fill="#1C1712" stroke="#FF9B42" stroke-width="1.3">
-            <animate attributeName="stroke-opacity" values="0.45;1;0.45;0.45" keyTimes="0;0.19;0.27;1" dur="4.4s" repeatCount="indefinite"/>
-            <animate attributeName="fill" values="#1C1712;#3A2612;#1C1712;#1C1712" keyTimes="0;0.19;0.27;1" dur="4.4s" repeatCount="indefinite"/>
-          </rect>
-          <text x="0" y="4" text-anchor="middle" fill="#FF9B42">RTL / VERILOG</text>
-        </g>
-      </g>
+      <rect x="0" y="0" width="96" height="22" rx="5" fill="#1C1712" stroke="#FF9B42" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="0.45;0.45;1;0.45;0.45" keyTimes="0;0.16;0.205;0.25;1" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#1C1712;#1C1712;#3D2812;#1C1712;#1C1712" keyTimes="0;0.16;0.205;0.25;1" dur="4.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="48" y="15" text-anchor="middle" fill="#FF9B42">RTL / VERILOG</text>
 
-      <g transform="translate(150, 11)">
-        <g>
-          <animateTransform attributeName="transform" type="scale" values="1;1.08;1;1" keyTimes="0;0.32;0.40;1" dur="4.4s" repeatCount="indefinite"/>
-          <rect x="-44" y="-11" width="88" height="22" rx="5" fill="#0E1D2B" stroke="#55DDF5" stroke-width="1.3">
-            <animate attributeName="stroke-opacity" values="0.4;1;0.4;0.4" keyTimes="0;0.32;0.40;1" dur="4.4s" repeatCount="indefinite"/>
-            <animate attributeName="fill" values="#0E1D2B;#163D5C;#0E1D2B;#0E1D2B" keyTimes="0;0.32;0.40;1" dur="4.4s" repeatCount="indefinite"/>
-          </rect>
-          <text x="0" y="4" text-anchor="middle" fill="#55DDF5">RISC-V / SoC</text>
-        </g>
-      </g>
+      <rect x="106" y="0" width="88" height="22" rx="5" fill="#0E1D2B" stroke="#55DDF5" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.28;0.327;0.37;1" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#0E1D2B;#0E1D2B;#164263;#0E1D2B;#0E1D2B" keyTimes="0;0.28;0.327;0.37;1" dur="4.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="150" y="15" text-anchor="middle" fill="#55DDF5">RISC-V / SoC</text>
 
-      <g transform="translate(255, 11)">
-        <g>
-          <animateTransform attributeName="transform" type="scale" values="1;1.08;1;1" keyTimes="0;0.45;0.53;1" dur="4.4s" repeatCount="indefinite"/>
-          <rect x="-51" y="-11" width="102" height="22" rx="5" fill="#0E1D2B" stroke="#55DDF5" stroke-width="1.3">
-            <animate attributeName="stroke-opacity" values="0.4;1;0.4;0.4" keyTimes="0;0.45;0.53;1" dur="4.4s" repeatCount="indefinite"/>
-            <animate attributeName="fill" values="#0E1D2B;#163D5C;#0E1D2B;#0E1D2B" keyTimes="0;0.45;0.53;1" dur="4.4s" repeatCount="indefinite"/>
-          </rect>
-          <text x="0" y="4" text-anchor="middle" fill="#55DDF5">FPGA / AI HW</text>
-        </g>
-      </g>
+      <rect x="204" y="0" width="102" height="22" rx="5" fill="#0E1D2B" stroke="#55DDF5" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.41;0.452;0.50;1" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#0E1D2B;#0E1D2B;#164263;#0E1D2B;#0E1D2B" keyTimes="0;0.41;0.452;0.50;1" dur="4.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="255" y="15" text-anchor="middle" fill="#55DDF5">FPGA / AI HW</text>
 
-      <g transform="translate(371, 11)">
-        <g>
-          <animateTransform attributeName="transform" type="scale" values="1;1.08;1;1" keyTimes="0;0.59;0.67;1" dur="4.4s" repeatCount="indefinite"/>
-          <rect x="-55" y="-11" width="110" height="22" rx="5" fill="#131B26" stroke="#FF9B42" stroke-width="1.3">
-            <animate attributeName="stroke-opacity" values="0.35;1;0.35;0.35" keyTimes="0;0.59;0.67;1" dur="4.4s" repeatCount="indefinite"/>
-            <animate attributeName="fill" values="#131B26;#332213;#131B26;#131B26" keyTimes="0;0.59;0.67;1" dur="4.4s" repeatCount="indefinite"/>
-          </rect>
-          <text x="0" y="4" text-anchor="middle" fill="#E8EDF4">SKY130 GDSII</text>
-        </g>
-      </g>
+      <rect x="316" y="0" width="110" height="22" rx="5" fill="#131B26" stroke="#FF9B42" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="0.35;0.35;1;0.35;0.35" keyTimes="0;0.54;0.59;0.64;1" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#131B26;#131B26;#362413;#131B26;#131B26" keyTimes="0;0.54;0.59;0.64;1" dur="4.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="371" y="15" text-anchor="middle" fill="#E8EDF4">SKY130 GDSII</text>
     </g>
   </g>
 

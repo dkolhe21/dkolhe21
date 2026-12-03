@@ -134,8 +134,5 @@ I enjoy working at the intersection of **computer architecture**, **digital desi
 <img src="./assets/banner/circuit-divider.svg" alt="Animated circuit divider" width="100%" />
 
 <div align="center">
-  <strong>Durgesh Kolhe</strong> · Hardware + AI Engineer<br/>
-  <a href="https://github.com/dkolhe21">GitHub</a> ·
-  <a href="https://dkolhe21.github.io/DK.SOC_21/">Silicon Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/durgesh-kolhe-8293022b7/">LinkedIn</a>
+  <strong>Durgesh Kolhe</strong> · Hardware + AI<br/>
 </div>

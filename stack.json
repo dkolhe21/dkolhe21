@@ -1,8 +1,8 @@
 [
-  { "name": "Verilog", "category": "HDL", "theme": "orange", "pose": "biscuits" },
-  { "name": "SystemVerilog", "category": "HDL", "theme": "orange", "pose": "purr" },
-  { "name": "Python", "category": "PROG", "theme": "cyan", "pose": "lick" },
-  { "name": "C", "category": "PROG", "theme": "steel", "pose": "twitch" },
-  { "name": "C++", "category": "PROG", "theme": "steel", "pose": "biscuits" },
-  { "name": "Bash", "category": "SHELL", "theme": "cyan", "pose": "purr", "easter_egg": "arch btw" }
+  { "name": "Verilog", "category": "HDL", "pose": "biscuits" },
+  { "name": "SystemVerilog", "category": "HDL", "pose": "coding" },
+  { "name": "Python", "category": "PROG", "pose": "lick" },
+  { "name": "C", "category": "PROG", "pose": "coding" },
+  { "name": "C++", "category": "PROG", "pose": "biscuits" },
+  { "name": "Bash", "category": "SHELL", "pose": "purr", "easter_egg": "arch btw" }
 ]

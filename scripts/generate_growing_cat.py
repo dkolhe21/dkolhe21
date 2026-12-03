@@ -67,12 +67,11 @@ def simulate_physics_hunt(
     targets: list[tuple[float, float, int]],
     bounds: tuple[float, float, float, float],
     seed_key: str,
-) -> tuple[list[tuple[float, float, float]], dict[int, int], int]:
-    """Simulate a 2D physics Rocket-Cat bouncing & steering into each IC chip."""
+) -> tuple[list[tuple[float, float, float]], dict[int, list[tuple[int, str]]], int]:
+    """2D physics Rocket-Cat with pseudo-random targeting & FIFO chip respawn."""
     xmin, ymin, xmax, ymax = bounds
     rng = random.Random(seed_key)
 
-    # Start near center of arena with random initial velocity
     px = (xmin + xmax) * 0.5
     py = (ymin + ymax) * 0.5
     angle = rng.uniform(0, 2 * math.pi)
@@ -80,73 +79,68 @@ def simulate_physics_hunt(
     vx = math.cos(angle) * speed
     vy = math.sin(angle) * speed
 
-    remaining = list(range(len(targets)))
-    rng.shuffle(remaining)  # Randomized hunt order seeded by real commit data
-
+    un_eaten = list(range(len(targets)))
+    eaten_fifo: list[int] = []
+    events: dict[int, list[tuple[int, str]]] = {i: [] for i in range(len(targets))}
     trajectory: list[tuple[float, float, float]] = []
-    eat_frames: dict[int, int] = {}
 
-    max_frames = 900
-    current_target = remaining.pop(0) if remaining else None
+    if not un_eaten:
+        return [(px, py, 0.0)], events, 0
 
-    for frame in range(max_frames):
+    total_eats = max(36, len(targets) * 2)
+    eats_done = 0
+    current_target = rng.choice(un_eaten)
+    respawn_threshold = min(4, max(1, len(targets) - 1))
+
+    for frame in range(1800):
         trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
+        tx, ty, _ = targets[current_target]
+        dx = tx - px
+        dy = ty - py
+        dist = math.hypot(dx, dy)
 
-        if current_target is not None:
-            tx, ty, _ = targets[current_target]
-            dx = tx - px
-            dy = ty - py
-            dist = math.hypot(dx, dy)
+        if dist <= 10.0:
+            px, py = tx, ty
+            f_idx = len(trajectory)
+            trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
+            events[current_target].append((f_idx, "eat"))
+            un_eaten.remove(current_target)
+            eaten_fifo.append(current_target)
+            eats_done += 1
 
-            if dist <= 10.0:
-                # Snap to exact chip center on collision so SVG arc-length matches 1:1
-                px, py = tx, ty
-                trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
-                eat_frames[current_target] = len(trajectory) - 1
-                current_target = remaining.pop(0) if remaining else None
-                if current_target is None:
-                    for _ in range(14):
-                        px = max(xmin, min(xmax, px + vx))
-                        py = max(ymin, min(ymax, py + vy))
-                        if px <= xmin or px >= xmax:
-                            vx = -vx
-                        if py <= ymin or py >= ymax:
-                            vy = -vy
-                        trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
-                    break
-            else:
-                steer = 3.2
-                ax = (dx / dist) * steer + rng.uniform(-0.25, 0.25)
-                ay = (dy / dist) * steer + rng.uniform(-0.25, 0.25)
-                vx += ax
-                vy += ay
-                spd = math.hypot(vx, vy)
-                target_spd = 7.5 if dist > 28 else 5.5
-                if spd > 0:
-                    vx = (vx / spd) * target_spd
-                    vy = (vy / spd) * target_spd
+            # When 3-4 chips remain, respawn the oldest eaten chip(s)
+            while len(un_eaten) <= respawn_threshold and eaten_fifo:
+                re_idx = eaten_fifo.pop(0)
+                un_eaten.append(re_idx)
+                events[re_idx].append((f_idx, "respawn"))
+
+            if eats_done >= total_eats:
+                break
+            current_target = rng.choice(un_eaten)
         else:
-            vx += rng.uniform(-0.3, 0.3)
-            vy += rng.uniform(-0.3, 0.3)
+            steer = 3.2
+            ax = (dx / dist) * steer + rng.uniform(-0.28, 0.28)
+            ay = (dy / dist) * steer + rng.uniform(-0.28, 0.28)
+            vx += ax
+            vy += ay
+            spd = math.hypot(vx, vy)
+            target_spd = 7.6 if dist > 28 else 5.6
+            if spd > 0:
+                vx = (vx / spd) * target_spd
+                vy = (vy / spd) * target_spd
 
         px += vx
         py += vy
-
-        # Arena wall bounce
         if px < xmin:
-            px = xmin
-            vx = abs(vx)
+            px, vx = xmin, abs(vx)
         elif px > xmax:
-            px = xmax
-            vx = -abs(vx)
+            px, vx = xmax, -abs(vx)
         if py < ymin:
-            py = ymin
-            vy = abs(vy)
+            py, vy = ymin, abs(vy)
         elif py > ymax:
-            py = ymax
-            vy = -abs(vy)
+            py, vy = ymax, -abs(vy)
 
-    return trajectory, eat_frames, max(1, len(trajectory) - 1)
+    return trajectory, events, eats_done
 
 
 def build_grid_and_hunter(
@@ -187,37 +181,44 @@ def build_grid_and_hunter(
 
     bounds = (ox - 4, oy - 4, ox + 52 * step_x + 4, oy + 6 * step_y + 4)
     seed_key = f"{commits}:{len(targets)}:{last_active_date}"
-    trajectory, eat_frames, _ = simulate_physics_hunt(targets, bounds, seed_key)
-    assert len(eat_frames) == len(targets), f"Missed chips: {len(targets) - len(eat_frames)}"
+    trajectory, events, eats_done = simulate_physics_hunt(targets, bounds, seed_key)
+    assert not targets or eats_done >= 1, "Rocket-Cat failed to eat any chips"
 
-    # Compute cumulative arc-length so chip eat keyTimes match SVG animateMotion 1:1
+    # Compute cumulative arc-length so chip eat/respawn keyTimes match SVG animateMotion 1:1
     cum_arc = [0.0]
     for k in range(1, len(trajectory)):
         cum_arc.append(cum_arc[-1] + math.hypot(trajectory[k][0] - trajectory[k - 1][0], trajectory[k][1] - trajectory[k - 1][1]))
     total_arc = max(1.0, cum_arc[-1])
-    loop_dur = round(max(8.0, total_arc / 145.0), 1)
+    loop_dur = round(max(12.0, total_arc / 145.0), 1)
 
-    # Render active IC chips with exact arc-length collision timing
+    # Render active IC chips with continuous FIFO eat/respawn opacity timelines
     for i, (cx, cy, lvl) in enumerate(targets):
         color = "#55DDF5" if lvl <= 2 else "#FF9B42"
-        f_eat = eat_frames.get(i)
-        if f_eat is not None:
-            t_hit = min(0.985, max(0.005, round(cum_arc[f_eat] / total_arc, 4)))
-            t_pre = max(0.001, round(t_hit - 0.004, 4))
-            t_rst = 0.992
+        ev_list = events.get(i, [])
+        anim_op = ""
+        burst = ""
+        if ev_list:
+            kt = [0.0]
+            vals = ["1"]
+            cur_op = "1"
+            for f_ev, kind in ev_list:
+                t_ev = min(0.992, max(kt[-1] + 0.002, round(cum_arc[f_ev] / total_arc, 4)))
+                t_pre = max(kt[-1] + 0.0005, round(t_ev - 0.002, 4))
+                if t_pre < t_ev:
+                    kt.append(t_pre)
+                    vals.append(cur_op)
+                cur_op = "0.1" if kind == "eat" else "1"
+                kt.append(t_ev)
+                vals.append(cur_op)
+            if kt[-1] < 1.0:
+                kt.append(1.0)
+                vals.append("1")
+            kt_str = ";".join(str(x) for x in kt)
+            val_str = ";".join(vals)
             anim_op = (
-                f'<animate attributeName="opacity" values="1;1;0.1;0.1;1" '
-                f'keyTimes="0;{t_pre};{t_hit};{t_rst};1" dur="{loop_dur}s" repeatCount="indefinite"/>'
+                f'<animate attributeName="opacity" values="{val_str}" '
+                f'keyTimes="{kt_str}" dur="{loop_dur}s" repeatCount="indefinite"/>'
             )
-            burst = (
-                f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="2" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0">'
-                f'<animate attributeName="r" values="2;2;12;12;2" keyTimes="0;{t_pre};{t_hit};{t_rst};1" dur="{loop_dur}s" repeatCount="indefinite"/>'
-                f'<animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;{t_pre};{t_hit};{t_rst};1" dur="{loop_dur}s" repeatCount="indefinite"/>'
-                f'</circle>'
-            )
-        else:
-            anim_op = ""
-            burst = ""
 
         cells_svg.append(
             f'<g>'

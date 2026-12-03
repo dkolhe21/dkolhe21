@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 312" width="864" height="312" role="img" aria-label="Silicon Stack and EDA Toolchain animated cat grid (16 tools)">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .pawL { animation: kneadL 0.9s ease-in-out infinite; }
+      .pawR { animation: kneadR 0.9s ease-in-out infinite; }
+      .pawLick { transform-origin: 33px 40px; animation: lick 2.2s ease-in-out infinite; }
+      .tongue { animation: blep 2.2s ease-in-out infinite; }
+      .purrBody { animation: purrShake 0.28s ease-in-out infinite; }
+      .purrWave { animation: waveRise 2.2s ease-in-out infinite; }
+      .tail { transform-origin: 39px 42px; animation: wag 2.8s ease-in-out infinite; }
+      .earR { transform-origin: 33px 16px; animation: twitch 3.5s ease-in-out infinite; }
+      @keyframes kneadL { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+      @keyframes kneadR { 0%, 100% { transform: translateY(-2.5px); } 50% { transform: translateY(0px); } }
+      @keyframes lick { 0%, 100% { transform: translate(0, 0); } 45%, 65% { transform: translate(-4px, -10px); } }
+      @keyframes blep { 0%, 30%, 80%, 100% { opacity: 0; } 45%, 65% { opacity: 1; } }
+      @keyframes purrShake { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(0.5px, -0.4px); } }
+      @keyframes waveRise { 0% { opacity: 0; transform: translateY(2px); } 50% { opacity: 0.95; } 100% { opacity: 0; transform: translateY(-3px); } }
+      @keyframes wag { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(9deg); } }
+      @keyframes twitch { 0%, 85%, 100% { transform: rotate(0deg); } 90% { transform: rotate(12deg); } }
+    </style>
+  </defs>
+  <rect width="864" height="312" rx="12" fill="#0B0F17" stroke="#1E354E" stroke-width="1.2"/>
+  <g transform="translate(14, 14)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#FF9B42" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <ellipse class="pawL" cx="23" cy="45" rx="3.2" ry="2.2" fill="#FFD3A3"/><ellipse class="pawR" cx="33" cy="45" rx="3.2" ry="2.2" fill="#FFD3A3"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#FFD3A3"/>
+      <circle cx="28" cy="24.5" r="9" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <path d="M 22.5 24 Q 24 22 25.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/><path d="M 30.5 24 Q 32 22 33.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Verilog</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#1C1712" stroke="#FF9B42" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">HDL</text>
+    
+  </g>
+  <g transform="translate(226, 14)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#FF9B42" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g class="purrBody">
+      
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#FFD3A3"/>
+      <circle cx="28" cy="24.5" r="9" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <text class="purrWave" x="4" y="15" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6">~purr</text>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">SystemVerilog</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#1C1712" stroke="#FF9B42" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">HDL</text>
+    
+  </g>
+  <g transform="translate(438, 14)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#FF9B42" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <path class="tail" d="M 39 42 C 45 41, 46 33, 42 30" fill="none" stroke="#FF9B42" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#FFD3A3"/>
+      <circle cx="28" cy="24.5" r="9" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <polygon class="earR" points="36,19 37,10 30,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">RTL Design</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#1C1712" stroke="#FF9B42" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">HDL</text>
+    
+  </g>
+  <g transform="translate(650, 14)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <g class="pawLick"><ellipse cx="33" cy="44" rx="3" ry="2.2" fill="#55DDF5"/></g>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <ellipse class="tongue" cx="28" cy="29.5" rx="1.8" ry="2.1" fill="#FF7EA5"/>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Python</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">PROG</text>
+    
+  </g>
+  <g transform="translate(14, 88)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#8B98A8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <path class="tail" d="M 39 42 C 45 41, 46 33, 42 30" fill="none" stroke="#253447" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#253447" stroke="#8B98A8" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#364961"/>
+      <circle cx="28" cy="24.5" r="9" fill="#253447" stroke="#8B98A8" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#253447" stroke="#8B98A8" stroke-width="0.8"/>
+      <polygon class="earR" points="36,19 37,10 30,16" fill="#253447" stroke="#8B98A8" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#E8EDF4"/><circle cx="32.5" cy="23.5" r="0.7" fill="#E8EDF4"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">C</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#131B26" stroke="#8B98A8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#E8EDF4" font-size="8.5" font-weight="700" class="mono">PROG</text>
+    
+  </g>
+  <g transform="translate(226, 88)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#8B98A8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <ellipse class="pawL" cx="23" cy="45" rx="3.2" ry="2.2" fill="#364961"/><ellipse class="pawR" cx="33" cy="45" rx="3.2" ry="2.2" fill="#364961"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#253447" stroke="#8B98A8" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#364961"/>
+      <circle cx="28" cy="24.5" r="9" fill="#253447" stroke="#8B98A8" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#253447" stroke="#8B98A8" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#253447" stroke="#8B98A8" stroke-width="0.8"/>
+      <path d="M 22.5 24 Q 24 22 25.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/><path d="M 30.5 24 Q 32 22 33.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">C++</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#131B26" stroke="#8B98A8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#E8EDF4" font-size="8.5" font-weight="700" class="mono">PROG</text>
+    
+  </g>
+  <g transform="translate(438, 88)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g class="purrBody">
+      
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <text class="purrWave" x="4" y="15" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6">~purr</text>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Vivado</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">EDA</text>
+    
+  </g>
+  <g transform="translate(650, 88)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <ellipse class="pawL" cx="23" cy="45" rx="3.2" ry="2.2" fill="#29567D"/><ellipse class="pawR" cx="33" cy="45" rx="3.2" ry="2.2" fill="#29567D"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <path d="M 22.5 24 Q 24 22 25.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/><path d="M 30.5 24 Q 32 22 33.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Yosys</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">EDA</text>
+    
+  </g>
+  <g transform="translate(14, 162)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <path class="tail" d="M 39 42 C 45 41, 46 33, 42 30" fill="none" stroke="#1C3D5A" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="earR" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">OpenLane</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">EDA</text>
+    
+  </g>
+  <g transform="translate(226, 162)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#FF9B42" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g class="purrBody">
+      
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#FFD3A3"/>
+      <circle cx="28" cy="24.5" r="9" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <text class="purrWave" x="4" y="15" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6">~purr</text>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Sky130</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#1C1712" stroke="#FF9B42" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">PDK</text>
+    
+  </g>
+  <g transform="translate(438, 162)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <g class="pawLick"><ellipse cx="33" cy="44" rx="3" ry="2.2" fill="#55DDF5"/></g>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <ellipse class="tongue" cx="28" cy="29.5" rx="1.8" ry="2.1" fill="#FF7EA5"/>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Cocotb</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">VERIF</text>
+    
+  </g>
+  <g transform="translate(650, 162)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#8B98A8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <path class="tail" d="M 39 42 C 45 41, 46 33, 42 30" fill="none" stroke="#253447" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#253447" stroke="#8B98A8" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#364961"/>
+      <circle cx="28" cy="24.5" r="9" fill="#253447" stroke="#8B98A8" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#253447" stroke="#8B98A8" stroke-width="0.8"/>
+      <polygon class="earR" points="36,19 37,10 30,16" fill="#253447" stroke="#8B98A8" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#E8EDF4"/><circle cx="32.5" cy="23.5" r="0.7" fill="#E8EDF4"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Linux</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#131B26" stroke="#8B98A8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#E8EDF4" font-size="8.5" font-weight="700" class="mono">ENV</text>
+    <text x="192" y="54" text-anchor="end" fill="#2A4059" font-size="7.5" class="mono">arch btw</text>
+  </g>
+  <g transform="translate(14, 236)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#FF9B42" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <ellipse class="pawL" cx="23" cy="45" rx="3.2" ry="2.2" fill="#FFD3A3"/><ellipse class="pawR" cx="33" cy="45" rx="3.2" ry="2.2" fill="#FFD3A3"/>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#FFD3A3"/>
+      <circle cx="28" cy="24.5" r="9" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <path d="M 22.5 24 Q 24 22 25.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/><path d="M 30.5 24 Q 32 22 33.5 24" fill="none" stroke="#0B0F17" stroke-width="1.4" stroke-linecap="round"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Git</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#1C1712" stroke="#FF9B42" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">ENV</text>
+    
+  </g>
+  <g transform="translate(226, 236)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g class="purrBody">
+      
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <text class="purrWave" x="4" y="15" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6">~purr</text>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">Bash</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">ENV</text>
+    
+  </g>
+  <g transform="translate(438, 236)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#FF9B42" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g class="purrBody">
+      
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#FFD3A3"/>
+      <circle cx="28" cy="24.5" r="9" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#FF9B42" stroke="#FF9B42" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <text class="purrWave" x="4" y="15" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="6">~purr</text>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">SVA</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#1C1712" stroke="#FF9B42" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">EXPLORE</text>
+    
+  </g>
+  <g transform="translate(650, 236)">
+    <rect width="200" height="62" rx="10" fill="#0D1520" stroke="#55DDF5" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(6, 5)">
+      <g>
+      <g class="pawLick"><ellipse cx="33" cy="44" rx="3" ry="2.2" fill="#55DDF5"/></g>
+      <ellipse cx="28" cy="38" rx="10.5" ry="8.5" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <ellipse cx="28" cy="40" rx="5.5" ry="4.5" fill="#29567D"/>
+      <circle cx="28" cy="24.5" r="9" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.9"/>
+      <polygon points="20,19 19,10 26,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <polygon class="" points="36,19 37,10 30,16" fill="#1C3D5A" stroke="#55DDF5" stroke-width="0.8"/>
+      <circle cx="24" cy="24" r="1.8" fill="#0B0F17"/><circle cx="32" cy="24" r="1.8" fill="#0B0F17"/><circle cx="24.5" cy="23.5" r="0.7" fill="#55DDF5"/><circle cx="32.5" cy="23.5" r="0.7" fill="#55DDF5"/>
+      <polygon points="26.8,26.8 29.2,26.8 28,28.4" fill="#FF9B42"/>
+      <ellipse class="tongue" cx="28" cy="29.5" rx="1.8" ry="2.1" fill="#FF7EA5"/>
+    </g>
+    </g>
+    <text x="64" y="27" fill="#E8EDF4" font-size="13.5" font-weight="700" class="sans">PyUVM</text>
+    <rect x="64" y="35" width="56" height="15" rx="4" fill="#0E1D2B" stroke="#55DDF5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="92" y="45.5" text-anchor="middle" fill="#55DDF5" font-size="8.5" font-weight="700" class="mono">EXPLORE</text>
+    
+  </g>
+</svg>

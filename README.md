@@ -84,43 +84,11 @@ I enjoy working at the intersection of **computer architecture**, **digital desi
 
 <img src="./assets/banner/header-stack.svg" alt="02 Silicon Stack and EDA Toolchain" width="100%" />
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="./assets/cats/cat-verilog.svg" alt="Orange Verilog HDL cat" width="60" /><br/>
-      <strong>HDL / RTL</strong><br/>
-      <img src="https://img.shields.io/badge/Verilog-FF9B42?style=flat-square&logoColor=0B0F17" alt="Verilog" />
-      <img src="https://img.shields.io/badge/SystemVerilog-FF9B42?style=flat-square&logoColor=0B0F17" alt="SystemVerilog" />
-      <img src="https://img.shields.io/badge/RTL_Design-FF9B42?style=flat-square&logoColor=0B0F17" alt="RTL Design" />
-    </td>
-    <td align="center" width="25%">
-      <img src="./assets/cats/cat-python.svg" alt="Cyan Python AI cat" width="60" /><br/>
-      <strong>Programming</strong><br/>
-      <img src="https://img.shields.io/badge/Python-55DDF5?style=flat-square&logo=python&logoColor=0B0F17" alt="Python" />
-      <img src="https://img.shields.io/badge/C-101C2B?style=flat-square&logo=c&logoColor=55DDF5" alt="C" />
-      <img src="https://img.shields.io/badge/C++-101C2B?style=flat-square&logo=cplusplus&logoColor=55DDF5" alt="C++" />
-    </td>
-    <td align="center" width="25%">
-      <img src="./assets/cats/cat-systemverilog.svg" alt="Orange SystemVerilog verification cat" width="60" /><br/>
-      <strong>EDA &amp; Silicon</strong><br/>
-      <img src="https://img.shields.io/badge/Vivado-101C2B?style=flat-square&logoColor=55DDF5" alt="Vivado" />
-      <img src="https://img.shields.io/badge/Yosys-101C2B?style=flat-square&logoColor=55DDF5" alt="Yosys" />
-      <img src="https://img.shields.io/badge/OpenLane-101C2B?style=flat-square&logoColor=55DDF5" alt="OpenLane" />
-      <img src="https://img.shields.io/badge/Sky130-101C2B?style=flat-square&logoColor=FF9B42" alt="Sky130" />
-    </td>
-    <td align="center" width="25%">
-      <img src="./assets/cats/cat-cpp.svg" alt="Steel C and C++ cat" width="60" /><br/>
-      <strong>Verification &amp; Env</strong><br/>
-      <img src="https://img.shields.io/badge/Cocotb-101C2B?style=flat-square&logoColor=55DDF5" alt="Cocotb" />
-      <img src="https://img.shields.io/badge/Linux-101C2B?style=flat-square&logo=linux&logoColor=E8EDF4" alt="Linux" />
-      <img src="https://img.shields.io/badge/Git-101C2B?style=flat-square&logo=git&logoColor=FF9B42" alt="Git" />
-      <img src="https://img.shields.io/badge/Bash-101C2B?style=flat-square&logo=gnubash&logoColor=55DDF5" alt="Bash" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/banner/silicon-stack-cats.svg" alt="Silicon Stack and EDA Toolchain animated cat grid" width="100%" />
+</div>
 
-> **Architecture Domains:** `RISC-V` · `FPGA` · `SoC` · `NoC` · `AI Acceleration` · `Computer Architecture`  
-> **Exploring:** `SVA` (SystemVerilog Assertions) · `PyUVM`
+> **Architecture Domains:** `RISC-V` · `FPGA` · `SoC` · `NoC` · `AI Acceleration` · `Computer Architecture`
 
 <img src="./assets/banner/header-telemetry.svg" alt="03 GitHub Telemetry and Evolving Lab Cat" width="100%" />
 

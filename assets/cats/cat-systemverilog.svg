@@ -1,17 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Orange SystemVerilog verification cat mascot with cyan visor">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Orange SystemVerilog cat purring with cyan visor">
   <style>
-    .visor { animation: glow 3s ease-in-out infinite; }
+    .purrBody { animation: purrShake 0.28s ease-in-out infinite; }
+    .purrWave { animation: waveRise 2.2s ease-in-out infinite; }
+    .visor { animation: glow 2.4s ease-in-out infinite; }
+    @keyframes purrShake { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(0.6px, -0.5px); } }
+    @keyframes waveRise { 0% { opacity: 0; transform: translateY(3px); } 50% { opacity: 0.95; } 100% { opacity: 0; transform: translateY(-4px); } }
     @keyframes glow { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
   </style>
   <rect x="2" y="2" width="60" height="60" rx="12" fill="#101C2B" stroke="#FF9B42" stroke-width="1.5"/>
-  <path d="M 46 47 C 54 44, 55 34, 49 30" fill="none" stroke="#FF9B42" stroke-width="4.5" stroke-linecap="round"/>
-  <ellipse cx="31" cy="43" rx="13" ry="11" fill="#FF9B42"/>
-  <circle cx="31" cy="27" r="11.5" fill="#FF9B42"/>
-  <polygon points="21,21 20,10 28,17" fill="#FF9B42"/>
-  <polygon points="41,21 42,10 34,17" fill="#FF9B42"/>
-  <!-- Cyan SVA Visor -->
-  <rect x="21" y="23" width="20" height="6.5" rx="3" fill="#0B0F17" stroke="#55DDF5" stroke-width="1.2" class="visor"/>
-  <line x1="24" y1="26.2" x2="38" y2="26.2" stroke="#55DDF5" stroke-width="1.8" stroke-dasharray="3 2"/>
-  <polygon points="29.5,31.5 32.5,31.5 31,33.5" fill="#C96A1B"/>
-  <text x="32" y="57" text-anchor="middle" fill="#FF9B42" font-family="ui-monospace, monospace" font-size="8" font-weight="700">SV / RTL</text>
+  <g class="purrBody">
+    <path d="M 46 48 C 54 45, 55 35, 49 31" fill="none" stroke="#FF9B42" stroke-width="4.2" stroke-linecap="round"/>
+    <ellipse cx="31" cy="43" rx="13" ry="11" fill="#FF9B42"/>
+    <ellipse cx="31" cy="45" rx="7" ry="6" fill="#FFD3A3"/>
+    <circle cx="31" cy="27" r="11" fill="#FF9B42"/>
+    <polygon points="21,21 20,10 28,17" fill="#FF9B42"/>
+    <polygon points="41,21 42,10 34,17" fill="#FF9B42"/>
+    <!-- Cyan SVA Visor -->
+    <rect x="21" y="23" width="20" height="6.2" rx="3" fill="#0B0F17" stroke="#55DDF5" stroke-width="1.2" class="visor"/>
+    <line x1="24" y1="26.1" x2="38" y2="26.1" stroke="#55DDF5" stroke-width="1.7" stroke-dasharray="3 2"/>
+    <polygon points="29.5,31 32.5,31 31,33" fill="#C96A1B"/>
+  </g>
+  <!-- Purr waves -->
+  <text class="purrWave" x="8" y="18" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="7" font-weight="700">purr</text>
+  <text class="purrWave" x="45" y="16" fill="#FF9B42" font-family="ui-monospace, monospace" font-size="8" font-weight="700">~</text>
 </svg>

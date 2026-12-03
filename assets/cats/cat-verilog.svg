@@ -1,22 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Orange Verilog HDL cat mascot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Orange Verilog cat making biscuits on an RTL pad">
   <style>
-    .tail { transform-origin: 48px 48px; animation: wag 2.8s ease-in-out infinite; }
+    .tail { transform-origin: 46px 46px; animation: wag 2.6s ease-in-out infinite; }
+    .pawL { animation: kneadL 0.9s ease-in-out infinite; }
+    .pawR { animation: kneadR 0.9s ease-in-out infinite; }
     @keyframes wag { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(10deg); } }
+    @keyframes kneadL { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+    @keyframes kneadR { 0%, 100% { transform: translateY(-3.5px); } 50% { transform: translateY(0px); } }
   </style>
   <rect x="2" y="2" width="60" height="60" rx="12" fill="#101C2B" stroke="#FF9B42" stroke-width="1.5"/>
-  <path class="tail" d="M 46 48 C 55 48, 56 36, 51 31" fill="none" stroke="#FF9B42" stroke-width="4.5" stroke-linecap="round"/>
-  <ellipse cx="30" cy="43" rx="13" ry="11" fill="#FF9B42"/>
-  <ellipse cx="30" cy="45" rx="7" ry="6" fill="#FFD3A3"/>
-  <circle cx="30" cy="27" r="11.5" fill="#FF9B42"/>
-  <polygon points="20,21 19,10 27,17" fill="#FF9B42"/>
-  <polygon points="40,21 41,10 33,17" fill="#FF9B42"/>
-  <polygon points="21,20 20.5,13 25.5,17" fill="#FFD3A3"/>
-  <polygon points="39,20 39.5,13 34.5,17" fill="#FFD3A3"/>
-  <circle cx="25.5" cy="27" r="2" fill="#0B0F17"/>
-  <circle cx="34.5" cy="27" r="2" fill="#0B0F17"/>
-  <circle cx="26" cy="26.3" r="0.8" fill="#55DDF5"/>
-  <circle cx="35" cy="26.3" r="0.8" fill="#55DDF5"/>
-  <polygon points="28.5,30 31.5,30 30,32" fill="#C96A1B"/>
-  <rect x="20" y="36" width="20" height="5" rx="2.5" fill="#0B0F17" stroke="#55DDF5" stroke-width="0.9"/>
-  <text x="32" y="57" text-anchor="middle" fill="#FF9B42" font-family="ui-monospace, monospace" font-size="8" font-weight="700">VERILOG</text>
+  <!-- RTL Silicon Cushion / Biscuit Pad -->
+  <rect x="14" y="48" width="36" height="8" rx="3" fill="#090D14" stroke="#55DDF5" stroke-width="1"/>
+  <text x="32" y="54" text-anchor="middle" fill="#55DDF5" font-family="ui-monospace, monospace" font-size="5.5" font-weight="700">RTL PAD</text>
+
+  <path class="tail" d="M 45 45 C 54 44, 55 33, 50 28" fill="none" stroke="#FF9B42" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="31" cy="39" rx="13" ry="10.5" fill="#FF9B42"/>
+  <ellipse cx="31" cy="41" rx="7" ry="6" fill="#FFD3A3"/>
+  <circle cx="31" cy="24" r="11" fill="#FF9B42"/>
+  <polygon points="21,18 20,8 28,15" fill="#FF9B42"/>
+  <polygon points="41,18 42,8 34,15" fill="#FF9B42"/>
+  <polygon points="22,17 21.5,11 26.5,15" fill="#FFD3A3"/>
+  <polygon points="40,17 40.5,11 35.5,15" fill="#FFD3A3"/>
+  <!-- Happy ^ ^ eyes while making biscuits -->
+  <path d="M 24.5 24 Q 26.5 21.5 28.5 24" fill="none" stroke="#0B0F17" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 33.5 24 Q 35.5 21.5 37.5 24" fill="none" stroke="#0B0F17" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="29.5,26.5 32.5,26.5 31,28.5" fill="#C96A1B"/>
+  <!-- Kneading Paws -->
+  <ellipse class="pawL" cx="25" cy="47" rx="4" ry="3" fill="#FFD3A3" stroke="#C96A1B" stroke-width="0.6"/>
+  <ellipse class="pawR" cx="37" cy="47" rx="4" ry="3" fill="#FFD3A3" stroke="#C96A1B" stroke-width="0.6"/>
 </svg>

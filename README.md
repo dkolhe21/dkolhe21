@@ -1,57 +1,202 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Duregsh Kolhe</h1>
+ <div align="center">
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=165&color=0:090D16,50:142B3A,100:090D16&text=DURGESH%20KOLHE&fontColor=E8F7FF&fontSize=38&fontAlignY=42&desc=SILICON%20%2F%2F%20INTELLIGENCE%20%2F%2F%20CURIOSITY&descAlignY=70&descSize=13&animation=fadeIn" width="100%" />
 
-## 📌 About Me
-- 💡 <em>✏️ Hey I am a very tech savy person who loves AI and VLSI.</em>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=850&color=FF9B42&center=true&vCenter=true&width=650&lines=Hardware+%2B+AI+Engineer;Turning+logic+into+intelligence.;RTL+%7C+RISC-V+%7C+FPGA+%7C+AI+Accelerators;Building+the+brains+behind+the+brains." />
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dkolhe21"><img src="https://www.gitskins.com/api/section/stats?username=dkolhe21&theme=github-dark&mode=dark" alt="dkolhe21's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=dkolhe21&theme=nightowl&hide_border=true&cache_seconds=86400" alt="dkolhe21's GitHub Streak" width="49%" />
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=dkolhe21&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=dkolhe21&theme=github-dark&mode=dark" alt="Duregsh Kolhe's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=dkolhe21&theme=github-dark&mode=dark" alt="dkolhe21's Activity Graph" />
-</p>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-142B3A?style=for-the-badge&logo=googlechrome&logoColor=72E5FF)](https://dkolhe21.github.io/DK.SOC_21/)
+[![GitHub](https://img.shields.io/badge/GITHUB-dkolhe21-161B22?style=for-the-badge&logo=github)](https://github.com/dkolhe21)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/durgesh-kolhe-8293022b7/)
 
-## 🛠️ Languages & Tools
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="155" />
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+*I make silicon do clever things. The cat makes sure I don't forget semicolons.*
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=dkolhe21&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=dkolhe21&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=dkolhe21&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
 </div>
 
-<p align="center"><sub>Duregsh Kolhe · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dkolhe21">GitSkins</a></sub></p>
+---
+
+### `01 // SYSTEM PROFILE`
+
+> **Hardware + AI enthusiast** interested in building intelligent systems from the logic level up.
+
+I work around the intersection of **digital design, computer architecture, and AI hardware**.
+
+- Designing and exploring processor architectures and RTL.
+- Building RISC-V and FPGA-based systems.
+- Exploring efficient AI inference on hardware.
+- Interested in SoC design, verification and silicon implementation.
+
+```text
+FOCUS       [ RTL DESIGN      ] [ COMPUTER ARCHITECTURE ]
+             [ AI ACCELERATION ] [ FPGA / SoC             ]
+
+PHILOSOPHY  Understand it → Build it → Verify it → Improve it
+STATUS      Compiling curiosity...
+```
+
+### `02 // SELECTED BUILDS`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 — TRINITY-RV32**
+
+<img src="https://img.shields.io/badge/RISC--V-FF9B42?style=flat-square" />
+<img src="https://img.shields.io/badge/SKY130-263746?style=flat-square" />
+
+A RISC-V processor implementation taken through an open-source RTL-to-GDSII flow.
+
+- RV32I, 3-stage pipeline
+- Caravel integration
+- 4 KB SRAM
+- RISC-V compliance: **37/37**
+- OpenLane / Sky130
+
+[Explore repository](https://github.com/dkolhe21)
+
+<img src="https://media.giphy.com/media/mlvSeq9ybkxW8/giphy.gif" width="100" />
+
+</td>
+<td width="50%" valign="top">
+
+**02 — TINY AI / FPGA**
+
+<img src="https://img.shields.io/badge/AI_HARDWARE-FF9B42?style=flat-square" />
+<img src="https://img.shields.io/badge/ZYNQ--7020-263746?style=flat-square" />
+
+Exploring neural inference with hardware-oriented design on FPGA.
+
+- Tiny transformer experimentation
+- INT8-oriented datapath
+- RTL FSM control
+- PYNQ-based workflow
+- On-chip inference exploration
+
+[Explore repository](https://github.com/dkolhe21)
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 — NoC / MULTI-TILE SoC**
+
+<img src="https://img.shields.io/badge/NETWORK--ON--CHIP-FF9B42?style=flat-square" />
+<img src="https://img.shields.io/badge/ARCHITECTURE-263746?style=flat-square" />
+
+An ongoing exploration of scalable multi-tile interconnect architecture.
+
+- 2×2 mesh emulation
+- Parametric N×N direction
+- N/S/E/W + local router structure
+- Cache-coherence study
+- Scalable SoC architecture
+
+[Explore repository](https://github.com/dkolhe21)
+
+</td>
+<td width="50%" valign="middle" align="center">
+
+<img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="145" />
+
+**THE LAB CAT**
+
+<sub>Chief of debugging. Sleeps during synthesis. Wakes up for snacks.</sub>
+
+</td>
+</tr>
+</table>
+
+### `03 // HARDWARE TOOLKIT`
+
+<div align="center">
+
+**THE ORANGE ZONE — HDL**
+
+<img src="https://img.shields.io/badge/Verilog-FF9B42?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SystemVerilog-FF9B42?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RTL-FF9B42?style=for-the-badge" />
+
+**COMPUTE & PROGRAMMING**
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github&theme=dark" />
+
+**ARCHITECTURE & IMPLEMENTATION**
+
+<img src="https://img.shields.io/badge/RISC--V-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FPGA-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SoC-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ASIC_Flow-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SKY130-203343?style=for-the-badge" />
+
+**EDA & VERIFICATION**
+
+<img src="https://img.shields.io/badge/Vivado-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Yosys-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OpenLane-203343?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cocotb-203343?style=for-the-badge" />
+
+</div>
+
+### `04 // GITHUB TELEMETRY`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dkolhe21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=72E5FF&icon_color=FF9B42&text_color=C9D1D9" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkolhe21&layout=compact&hide_border=true&bg_color=0D1117&title_color=72E5FF&text_color=C9D1D9" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dkolhe21&hide_border=true&background=0D1117&ring=FF9B42&fire=FF9B42&currStreakLabel=72E5FF&sideLabels=C9D1D9&dates=7D8590" />
+
+</div>
+
+### `05 // CAT.EXE — GROWTH PROCESS`
+
+<div align="center">
+
+**Stage 1 — First commit**
+```text
+ /\_/\
+( o.o )
+ > ^ <
+```
+
+**Stage 2 — More commits**
+```text
+ /\_/\
+( o.o )  < more RTL!
+ /|   |\
+```
+
+**Stage 3 — Full silicon engineer**
+```text
+ /\_/\
+( 0.0 )  < SYNTHESIS COMPLETE
+ /|___|\
+  /   \
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=1800&pause=500&color=FF9B42&center=true&vCenter=true&width=500&lines=cat.grow(commits);;cat.debugs( RTL ); ;cat.demands( snacks );" />
+
+</div>
+
+### `06 // ESTABLISH CONNECTION`
+
+<div align="center">
+
+Interested in hardware, AI, architecture or building something unusual?
+
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/durgesh-kolhe-8293022b7/)
+[![Portfolio](https://img.shields.io/badge/ENTER_THE_LAB-72E5FF?style=for-the-badge&logo=googlechrome&logoColor=08111D)](https://dkolhe21.github.io/DK.SOC_21/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:142B3A,100:090D16&height=100&section=footer" width="100%" />
+
+<sub>Made of logic gates, late nights, and orange cats. 🐈</sub>
+
+</div>

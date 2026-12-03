@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0F17" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1E354E"/>
+      <stop offset="50%" stop-color="#55DDF5" stop-opacity="0.75"/>
+      <stop offset="80%" stop-color="#FF9B42" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M 30 14 H 420 L 434 7 H 766 L 780 14 H 1170" fill="none" stroke="url(#divLine)" stroke-width="1.5"/>
+  <circle cx="420" cy="14" r="3" fill="#55DDF5"/>
+  <circle cx="600" cy="7" r="3.5" fill="#FF9B42"/>
+  <circle cx="780" cy="14" r="3" fill="#55DDF5"/>
+  <circle r="3" fill="#55DDF5">
+    <animateMotion dur="4.5s" repeatCount="indefinite" path="M 30 14 H 420 L 434 7 H 766 L 780 14 H 1170"/>
+  </circle>
+</svg>

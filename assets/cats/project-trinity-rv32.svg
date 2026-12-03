@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150" role="img" aria-label="Trinity-RV32 RISC-V 3-stage pipeline processor cat illustration">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pulse { animation: p 2.8s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+  </style>
+  <rect width="240" height="150" rx="10" fill="#0B0F17" stroke="#1E354E" stroke-width="1.5"/>
+  <!-- 3-Stage Pipeline Diagram -->
+  <g transform="translate(14, 18)" class="mono" font-size="9" font-weight="700">
+    <rect x="0" y="0" width="38" height="26" rx="4" fill="#101C2B" stroke="#FF9B42" stroke-width="1.2"/>
+    <text x="19" y="16" text-anchor="middle" fill="#FF9B42">IF</text>
+    <line x1="38" y1="13" x2="50" y2="13" stroke="#55DDF5" stroke-width="1.5"/>
+    <rect x="50" y="0" width="44" height="26" rx="4" fill="#101C2B" stroke="#55DDF5" stroke-width="1.2"/>
+    <text x="72" y="16" text-anchor="middle" fill="#55DDF5">ID/EX</text>
+    <line x1="94" y1="13" x2="106" y2="13" stroke="#55DDF5" stroke-width="1.5"/>
+    <rect x="106" y="0" width="52" height="26" rx="4" fill="#101C2B" stroke="#55DDF5" stroke-width="1.2"/>
+    <text x="132" y="16" text-anchor="middle" fill="#E8EDF4">MEM/WB</text>
+  </g>
+  <!-- Pipeline pulse -->
+  <circle r="2.5" fill="#FF9B42">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 18 31 H 168"/>
+  </circle>
+
+  <!-- Sky130 GDSII Die Box -->
+  <g transform="translate(14, 58)">
+    <rect x="0" y="0" width="114" height="74" rx="6" fill="#101C2B" stroke="#284666" stroke-width="1.2"/>
+    <rect x="10" y="10" width="42" height="24" rx="3" fill="#162A42" stroke="#55DDF5" stroke-width="1"/>
+    <text x="31" y="25" text-anchor="middle" fill="#55DDF5" font-size="8" class="mono">2KB IMEM</text>
+    <rect x="60" y="10" width="44" height="24" rx="3" fill="#162A42" stroke="#55DDF5" stroke-width="1"/>
+    <text x="82" y="25" text-anchor="middle" fill="#55DDF5" font-size="8" class="mono">2KB DMEM</text>
+    <rect x="10" y="42" width="94" height="22" rx="3" fill="#1C1712" stroke="#FF9B42" stroke-width="1"/>
+    <text x="57" y="56" text-anchor="middle" fill="#FF9B42" font-size="8.5" font-weight="700" class="mono">SKY130 · 37/37</text>
+  </g>
+
+  <!-- Orange Processor Cat -->
+  <g transform="translate(152, 50)">
+    <path d="M 52 72 C 66 72, 68 54, 60 47" fill="none" stroke="#FF9B42" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="34" cy="64" rx="18" ry="15" fill="#FF9B42"/>
+    <ellipse cx="34" cy="67" rx="10" ry="9" fill="#FFD3A3"/>
+    <circle cx="34" cy="39" r="16" fill="#FF9B42"/>
+    <polygon points="20,30 18,14 30,24" fill="#FF9B42"/>
+    <polygon points="48,30 50,14 38,24" fill="#FF9B42"/>
+    <circle cx="28" cy="39" r="2.6" fill="#0B0F17"/>
+    <circle cx="40" cy="39" r="2.6" fill="#0B0F17"/>
+    <circle cx="28.8" cy="38.2" r="1" fill="#55DDF5" class="pulse"/>
+    <circle cx="40.8" cy="38.2" r="1" fill="#55DDF5" class="pulse"/>
+    <polygon points="32,43 36,43 34,46" fill="#C96A1B"/>
+    <rect x="22" y="52" width="24" height="5" rx="2.5" fill="#0B0F17" stroke="#55DDF5" stroke-width="1"/>
+  </g>
+</svg>

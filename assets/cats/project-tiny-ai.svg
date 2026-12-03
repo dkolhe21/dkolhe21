@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150" role="img" aria-label="Tiny AI on FPGA cat illustration with INT8 tensor grid">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pulse { animation: p 2.5s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+  </style>
+  <rect width="240" height="150" rx="10" fill="#0B0F17" stroke="#1E354E" stroke-width="1.5"/>
+  <!-- INT8 MAC Grid / FPGA Fabric -->
+  <g transform="translate(14, 18)">
+    <rect x="0" y="0" width="114" height="114" rx="8" fill="#101C2B" stroke="#284666" stroke-width="1.2"/>
+    <text x="57" y="18" text-anchor="middle" fill="#55DDF5" font-size="9" font-weight="700" class="mono">ZYNQ-7020 · INT8</text>
+    <!-- 4x4 tiny MAC cells -->
+    <g transform="translate(15, 28)">
+      <rect x="0" y="0" width="16" height="14" rx="2" fill="#162A42" stroke="#55DDF5" stroke-width="0.9"/>
+      <rect x="22" y="0" width="16" height="14" rx="2" fill="#162A42" stroke="#FF9B42" stroke-width="0.9" class="pulse"/>
+      <rect x="44" y="0" width="16" height="14" rx="2" fill="#162A42" stroke="#55DDF5" stroke-width="0.9"/>
+      <rect x="66" y="0" width="16" height="14" rx="2" fill="#162A42" stroke="#55DDF5" stroke-width="0.9"/>
+      <rect x="0" y="20" width="16" height="14" rx="2" fill="#162A42" stroke="#FF9B42" stroke-width="0.9" class="pulse"/>
+      <rect x="22" y="20" width="16" height="14" rx="2" fill="#162A42" stroke="#55DDF5" stroke-width="0.9"/>
+      <rect x="44" y="20" width="16" height="14" rx="2" fill="#162A42" stroke="#FF9B42" stroke-width="0.9"/>
+      <rect x="66" y="20" width="16" height="14" rx="2" fill="#162A42" stroke="#55DDF5" stroke-width="0.9"/>
+      <rect x="0" y="40" width="82" height="18" rx="3" fill="#1C1712" stroke="#FF9B42" stroke-width="1"/>
+      <text x="41" y="52" text-anchor="middle" fill="#FF9B42" font-size="8" font-weight="700" class="mono">FSM RTL · PYNQ</text>
+    </g>
+    <text x="57" y="104" text-anchor="middle" fill="#8B98A8" font-size="8" class="mono">~390K PARAMS</text>
+  </g>
+
+  <!-- AI Cat with Neural Halo -->
+  <g transform="translate(152, 46)">
+    <circle cx="34" cy="36" r="28" fill="none" stroke="#55DDF5" stroke-width="1" stroke-dasharray="4 3" class="pulse"/>
+    <path d="M 52 76 C 65 76, 68 58, 60 51" fill="none" stroke="#FF9B42" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="34" cy="68" rx="17" ry="15" fill="#FF9B42"/>
+    <circle cx="34" cy="43" r="15.5" fill="#FF9B42"/>
+    <polygon points="20,34 18,18 30,28" fill="#FF9B42"/>
+    <polygon points="48,34 50,18 38,28" fill="#FF9B42"/>
+    <circle cx="28" cy="43" r="2.5" fill="#0B0F17"/>
+    <circle cx="40" cy="43" r="2.5" fill="#0B0F17"/>
+    <circle cx="28.8" cy="42.2" r="1" fill="#55DDF5"/>
+    <circle cx="40.8" cy="42.2" r="1" fill="#55DDF5"/>
+    <polygon points="32,47 36,47 34,50" fill="#C96A1B"/>
+    <rect x="24" y="61" width="20" height="11" rx="3" fill="#0B0F17" stroke="#55DDF5" stroke-width="1"/>
+    <text x="34" y="69" text-anchor="middle" fill="#55DDF5" font-size="6.5" font-weight="700" class="mono">TENSOR</text>
+  </g>
+</svg>

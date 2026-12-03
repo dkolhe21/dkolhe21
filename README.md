@@ -1,202 +1,159 @@
- <div align="center">
+<div align="center">
+  <a href="https://dkolhe21.github.io/DK.SOC_21/">
+    <img src="./assets/banner/hero-silicon-lab.svg" alt="Silicon x Intelligence — Durgesh Kolhe, Hardware + AI Engineer, cyber-silicon banner with orange HDL cat" width="100%" />
+  </a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=165&color=0:090D16,50:142B3A,100:090D16&text=DURGESH%20KOLHE&fontColor=E8F7FF&fontSize=38&fontAlignY=42&desc=SILICON%20%2F%2F%20INTELLIGENCE%20%2F%2F%20CURIOSITY&descAlignY=70&descSize=13&animation=fadeIn" width="100%" />
+  <p>
+    <a href="https://github.com/dkolhe21"><img src="https://img.shields.io/badge/GitHub-@dkolhe21-0B0F17?style=for-the-badge&logo=github&logoColor=55DDF5&labelColor=101C2B" alt="GitHub profile @dkolhe21" /></a>
+    <a href="https://dkolhe21.github.io/DK.SOC_21/"><img src="https://img.shields.io/badge/Portfolio-DK.SOC__21-0B0F17?style=for-the-badge&logo=googlechrome&logoColor=FF9B42&labelColor=101C2B" alt="Silicon Portfolio Website" /></a>
+    <a href="https://www.linkedin.com/in/durgesh-kolhe-8293022b7/"><img src="https://img.shields.io/badge/LinkedIn-Durgesh_Kolhe-0B0F17?style=for-the-badge&logo=linkedin&logoColor=55DDF5&labelColor=101C2B" alt="LinkedIn profile for Durgesh Kolhe" /></a>
+  </p>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=850&color=FF9B42&center=true&vCenter=true&width=650&lines=Hardware+%2B+AI+Engineer;Turning+logic+into+intelligence.;RTL+%7C+RISC-V+%7C+FPGA+%7C+AI+Accelerators;Building+the+brains+behind+the+brains." />
+<img src="./assets/banner/circuit-divider.svg" alt="Animated circuit divider" width="100%" />
+
+## About // Engineering Profile
+
+I enjoy working at the intersection of **computer architecture**, **digital design**, and **AI hardware** — from processor RTL to FPGA-based acceleration and efficient inference.
+
+- **Background:** B.E. in Electronics & Telecommunication (Class of 2026), K.K. Wagh College of Engineering & Research, SPPU
+- **Languages:** English · Hindi · Marathi
+- **Current Focus:**
+  - *Hands-on:* RTL Design (`Verilog` / `SystemVerilog`), `RISC-V` Processor Architecture, `FPGA` Prototyping (`Zynq-7020`), `OpenLane` / `Sky130` RTL-to-GDSII, Hardware-oriented `INT8` Inference
+  - *Active Exploration:* `NoC` Mesh Interconnects, Cache Coherence (`MESI`), `SVA` & `PyUVM` Verification
+
+<img src="./assets/banner/header-projects.svg" alt="01 Featured Silicon and Hardware Builds" width="100%" />
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle">
+      <img src="./assets/cats/project-trinity-rv32.svg" alt="Trinity-RV32 RISC-V 3-stage pipeline cat illustration" width="230" />
+    </td>
+    <td valign="top">
+      <h3>1. Trinity-RV32 &nbsp;<code>RISC-V</code> <code>RTL-to-GDSII</code></h3>
+      <p>
+        <strong>3-stage RV32I processor</strong> (<code>IF</code> → <code>ID/EX</code> → <code>MEM/WB</code>) integrated with the Efabless Caravel wrapper and hardened through the OpenLane flow on the <strong>Sky130 PDK</strong>.
+      </p>
+      <ul>
+        <li><strong>Memory:</strong> 4 KB SRAM (2 KB instruction memory + 2 KB data memory)</li>
+        <li><strong>Verification:</strong> 37/37 RISC-V compliance tests passed</li>
+        <li><strong>Physical Implementation:</strong> GDSII generated (not fabricated); ~6.16 / 6.25 mm² core/macro area; 9.25 ns reported slack; 100 MHz safe operating target (~120 MHz theoretical)</li>
+      </ul>
+      <p>
+        <a href="https://github.com/dkolhe21/Trinity-RV32"><strong>→ View Repository (dkolhe21/Trinity-RV32)</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="260" align="center" valign="middle">
+      <img src="./assets/cats/project-tiny-ai.svg" alt="Tiny AI on FPGA cat illustration with INT8 tensor grid" width="230" />
+    </td>
+    <td valign="top">
+      <h3>2. Tiny AI / FPGA Accelerator &nbsp;<code>AI Hardware</code> <code>Zynq-7020</code></h3>
+      <p>
+        Hardware-oriented neural inference experimentation on the <strong>Zynq-7000 (Zynq-7020)</strong> family using a <strong>PYNQ</strong> workflow.
+      </p>
+      <ul>
+        <li><strong>Implemented / Experimented:</strong> Tiny transformer (~390K parameters), INT8-oriented hardware datapath, hardwired FSM-based RTL control</li>
+        <li><strong>Architectural Exploration (Concept / Study):</strong> 16×16 MAC array (256 INT8 MACs/cycle), 128-bit microcoded ISA, BRAM-based KV cache, GQA, RoPE, SwiGLU, and RMSNorm</li>
+      </ul>
+      <p>
+        <em>Repository link pending — placeholder until public repo URL is assigned.</em>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="260" align="center" valign="middle">
+      <img src="./assets/cats/project-noc-mesh.svg" alt="NoC Multi-tile 2x2 mesh architecture cat illustration" width="230" />
+    </td>
+    <td valign="top">
+      <h3>3. NoC / Multi-tile SoC &nbsp;<code>SoC Architecture</code> <code>Interconnect</code></h3>
+      <p>
+        Ongoing architecture and RTL design work exploring scalable on-chip interconnects for multi-tile systems.
+      </p>
+      <ul>
+        <li><strong>Current Emulation:</strong> 2×2 mesh topology with 5-port (North / South / East / West / Local) router structure</li>
+        <li><strong>Ongoing Study &amp; Direction:</strong> Parametric N×N mesh scaling, 4×4 mesh evaluation, MESI cache-coherence protocol study, and write-back vs. write-through policy exploration</li>
+      </ul>
+      <p>
+        <em>Repository link pending — placeholder until public repo URL is assigned.</em>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<img src="./assets/banner/header-stack.svg" alt="02 Silicon Stack and EDA Toolchain" width="100%" />
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="./assets/cats/cat-verilog.svg" alt="Orange Verilog HDL cat" width="60" /><br/>
+      <strong>HDL / RTL</strong><br/>
+      <img src="https://img.shields.io/badge/Verilog-FF9B42?style=flat-square&logoColor=0B0F17" alt="Verilog" />
+      <img src="https://img.shields.io/badge/SystemVerilog-FF9B42?style=flat-square&logoColor=0B0F17" alt="SystemVerilog" />
+      <img src="https://img.shields.io/badge/RTL_Design-FF9B42?style=flat-square&logoColor=0B0F17" alt="RTL Design" />
+    </td>
+    <td align="center" width="25%">
+      <img src="./assets/cats/cat-python.svg" alt="Cyan Python AI cat" width="60" /><br/>
+      <strong>Programming</strong><br/>
+      <img src="https://img.shields.io/badge/Python-55DDF5?style=flat-square&logo=python&logoColor=0B0F17" alt="Python" />
+      <img src="https://img.shields.io/badge/C-101C2B?style=flat-square&logo=c&logoColor=55DDF5" alt="C" />
+      <img src="https://img.shields.io/badge/C++-101C2B?style=flat-square&logo=cplusplus&logoColor=55DDF5" alt="C++" />
+    </td>
+    <td align="center" width="25%">
+      <img src="./assets/cats/cat-systemverilog.svg" alt="Orange SystemVerilog verification cat" width="60" /><br/>
+      <strong>EDA &amp; Silicon</strong><br/>
+      <img src="https://img.shields.io/badge/Vivado-101C2B?style=flat-square&logoColor=55DDF5" alt="Vivado" />
+      <img src="https://img.shields.io/badge/Yosys-101C2B?style=flat-square&logoColor=55DDF5" alt="Yosys" />
+      <img src="https://img.shields.io/badge/OpenLane-101C2B?style=flat-square&logoColor=55DDF5" alt="OpenLane" />
+      <img src="https://img.shields.io/badge/Sky130-101C2B?style=flat-square&logoColor=FF9B42" alt="Sky130" />
+    </td>
+    <td align="center" width="25%">
+      <img src="./assets/cats/cat-cpp.svg" alt="Steel C and C++ cat" width="60" /><br/>
+      <strong>Verification &amp; Env</strong><br/>
+      <img src="https://img.shields.io/badge/Cocotb-101C2B?style=flat-square&logoColor=55DDF5" alt="Cocotb" />
+      <img src="https://img.shields.io/badge/Linux-101C2B?style=flat-square&logo=linux&logoColor=E8EDF4" alt="Linux" />
+      <img src="https://img.shields.io/badge/Git-101C2B?style=flat-square&logo=git&logoColor=FF9B42" alt="Git" />
+      <img src="https://img.shields.io/badge/Bash-101C2B?style=flat-square&logo=gnubash&logoColor=55DDF5" alt="Bash" />
+    </td>
+  </tr>
+</table>
+
+> **Architecture Domains:** `RISC-V` · `FPGA` · `SoC` · `NoC` · `AI Acceleration` · `Computer Architecture`  
+> **Exploring:** `SVA` (SystemVerilog Assertions) · `PyUVM`
+
+<img src="./assets/banner/header-telemetry.svg" alt="03 GitHub Telemetry and Evolving Lab Cat" width="100%" />
+
+<div align="center">
+  <img src="./assets/cats/growing-code-cat.svg" alt="Growing code cat mascot driven by public GitHub commit count" width="100%" />
+</div>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-142B3A?style=for-the-badge&logo=googlechrome&logoColor=72E5FF)](https://dkolhe21.github.io/DK.SOC_21/)
-[![GitHub](https://img.shields.io/badge/GITHUB-dkolhe21-161B22?style=for-the-badge&logo=github)](https://github.com/dkolhe21)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/durgesh-kolhe-8293022b7/)
-
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="155" />
-
-*I make silicon do clever things. The cat makes sure I don't forget semicolons.*
-
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://github-readme-stats.vercel.app/api?username=dkolhe21&show_icons=true&bg_color=0B0F17&title_color=55DDF5&icon_color=FF9B42&text_color=E8EDF4&border_color=1E354E&hide_border=false" alt="GitHub Stats for dkolhe21" height="165" />
+      </td>
+      <td align="center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkolhe21&layout=compact&bg_color=0B0F17&title_color=55DDF5&text_color=E8EDF4&border_color=1E354E&hide_border=false" alt="Top Languages in dkolhe21 repositories" height="165" />
+      </td>
+    </tr>
+  </table>
+  <p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=dkolhe21&background=0B0F17&border=1E354E&stroke=1E354E&ring=FF9B42&fire=FF9B42&currStreakNum=E8EDF4&sideNums=E8EDF4&currStreakLabel=55DDF5&sideLabels=8B98A8&dates=8B98A8" alt="GitHub Contribution Streak for dkolhe21" />
+  </p>
+  <p>
+    <sub><em>Note: GitHub language statistics reflect public repository file composition and do not directly measure engineering proficiency.</em></sub>
+  </p>
 </div>
 
----
-
-### `01 // SYSTEM PROFILE`
-
-> **Hardware + AI enthusiast** interested in building intelligent systems from the logic level up.
-
-I work around the intersection of **digital design, computer architecture, and AI hardware**.
-
-- Designing and exploring processor architectures and RTL.
-- Building RISC-V and FPGA-based systems.
-- Exploring efficient AI inference on hardware.
-- Interested in SoC design, verification and silicon implementation.
-
-```text
-FOCUS       [ RTL DESIGN      ] [ COMPUTER ARCHITECTURE ]
-             [ AI ACCELERATION ] [ FPGA / SoC             ]
-
-PHILOSOPHY  Understand it → Build it → Verify it → Improve it
-STATUS      Compiling curiosity...
-```
-
-### `02 // SELECTED BUILDS`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 — TRINITY-RV32**
-
-<img src="https://img.shields.io/badge/RISC--V-FF9B42?style=flat-square" />
-<img src="https://img.shields.io/badge/SKY130-263746?style=flat-square" />
-
-A RISC-V processor implementation taken through an open-source RTL-to-GDSII flow.
-
-- RV32I, 3-stage pipeline
-- Caravel integration
-- 4 KB SRAM
-- RISC-V compliance: **37/37**
-- OpenLane / Sky130
-
-[Explore repository](https://github.com/dkolhe21)
-
-<img src="https://media.giphy.com/media/mlvSeq9ybkxW8/giphy.gif" width="100" />
-
-</td>
-<td width="50%" valign="top">
-
-**02 — TINY AI / FPGA**
-
-<img src="https://img.shields.io/badge/AI_HARDWARE-FF9B42?style=flat-square" />
-<img src="https://img.shields.io/badge/ZYNQ--7020-263746?style=flat-square" />
-
-Exploring neural inference with hardware-oriented design on FPGA.
-
-- Tiny transformer experimentation
-- INT8-oriented datapath
-- RTL FSM control
-- PYNQ-based workflow
-- On-chip inference exploration
-
-[Explore repository](https://github.com/dkolhe21)
-
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 — NoC / MULTI-TILE SoC**
-
-<img src="https://img.shields.io/badge/NETWORK--ON--CHIP-FF9B42?style=flat-square" />
-<img src="https://img.shields.io/badge/ARCHITECTURE-263746?style=flat-square" />
-
-An ongoing exploration of scalable multi-tile interconnect architecture.
-
-- 2×2 mesh emulation
-- Parametric N×N direction
-- N/S/E/W + local router structure
-- Cache-coherence study
-- Scalable SoC architecture
-
-[Explore repository](https://github.com/dkolhe21)
-
-</td>
-<td width="50%" valign="middle" align="center">
-
-<img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="145" />
-
-**THE LAB CAT**
-
-<sub>Chief of debugging. Sleeps during synthesis. Wakes up for snacks.</sub>
-
-</td>
-</tr>
-</table>
-
-### `03 // HARDWARE TOOLKIT`
+<img src="./assets/banner/circuit-divider.svg" alt="Animated circuit divider" width="100%" />
 
 <div align="center">
-
-**THE ORANGE ZONE — HDL**
-
-<img src="https://img.shields.io/badge/Verilog-FF9B42?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SystemVerilog-FF9B42?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RTL-FF9B42?style=for-the-badge" />
-
-**COMPUTE & PROGRAMMING**
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github&theme=dark" />
-
-**ARCHITECTURE & IMPLEMENTATION**
-
-<img src="https://img.shields.io/badge/RISC--V-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FPGA-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SoC-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ASIC_Flow-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SKY130-203343?style=for-the-badge" />
-
-**EDA & VERIFICATION**
-
-<img src="https://img.shields.io/badge/Vivado-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Yosys-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OpenLane-203343?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cocotb-203343?style=for-the-badge" />
-
-</div>
-
-### `04 // GITHUB TELEMETRY`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dkolhe21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=72E5FF&icon_color=FF9B42&text_color=C9D1D9" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkolhe21&layout=compact&hide_border=true&bg_color=0D1117&title_color=72E5FF&text_color=C9D1D9" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dkolhe21&hide_border=true&background=0D1117&ring=FF9B42&fire=FF9B42&currStreakLabel=72E5FF&sideLabels=C9D1D9&dates=7D8590" />
-
-</div>
-
-### `05 // CAT.EXE — GROWTH PROCESS`
-
-<div align="center">
-
-**Stage 1 — First commit**
-```text
- /\_/\
-( o.o )
- > ^ <
-```
-
-**Stage 2 — More commits**
-```text
- /\_/\
-( o.o )  < more RTL!
- /|   |\
-```
-
-**Stage 3 — Full silicon engineer**
-```text
- /\_/\
-( 0.0 )  < SYNTHESIS COMPLETE
- /|___|\
-  /   \
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=1800&pause=500&color=FF9B42&center=true&vCenter=true&width=500&lines=cat.grow(commits);;cat.debugs( RTL ); ;cat.demands( snacks );" />
-
-</div>
-
-### `06 // ESTABLISH CONNECTION`
-
-<div align="center">
-
-Interested in hardware, AI, architecture or building something unusual?
-
-[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/durgesh-kolhe-8293022b7/)
-[![Portfolio](https://img.shields.io/badge/ENTER_THE_LAB-72E5FF?style=for-the-badge&logo=googlechrome&logoColor=08111D)](https://dkolhe21.github.io/DK.SOC_21/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:142B3A,100:090D16&height=100&section=footer" width="100%" />
-
-<sub>Made of logic gates, late nights, and orange cats. 🐈</sub>
-
+  <strong>Durgesh Kolhe</strong> · Hardware + AI Engineer<br/>
+  <a href="https://github.com/dkolhe21">GitHub</a> ·
+  <a href="https://dkolhe21.github.io/DK.SOC_21/">Silicon Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/durgesh-kolhe-8293022b7/">LinkedIn</a>
 </div>

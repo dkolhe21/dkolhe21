@@ -27,10 +27,28 @@ I enjoy working at the intersection of **computer architecture**, **digital desi
 <table>
   <tr>
     <td width="260" align="center" valign="middle">
+      <img src="./assets/cats/project-noc-mesh.svg" alt="NoC Multi-tile 2x2 mesh architecture cat illustration" width="230" />
+    </td>
+    <td valign="top">
+      <h3>1. NoC / Multi-tile SoC &nbsp;<code>SoC Architecture</code> <code>Interconnect</code></h3>
+      <p>
+        Ongoing architecture and RTL design work exploring scalable on-chip interconnects for multi-tile systems.
+      </p>
+      <ul>
+        <li><strong>Current Emulation:</strong> 2×2 mesh topology with 5-port (North / South / East / West / Local) router structure</li>
+        <li><strong>Ongoing Study &amp; Direction:</strong> Parametric N×N mesh scaling, 4×4 mesh evaluation, MESI cache-coherence protocol study, and write-back vs. write-through policy exploration</li>
+      </ul>
+      <p>
+        <em>Repository link pending — placeholder until public repo URL is assigned.</em>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="260" align="center" valign="middle">
       <img src="./assets/cats/project-trinity-rv32.svg" alt="Trinity-RV32 RISC-V 3-stage pipeline cat illustration" width="230" />
     </td>
     <td valign="top">
-      <h3>1. Trinity-RV32 &nbsp;<code>RISC-V</code> <code>RTL-to-GDSII</code></h3>
+      <h3>2. Trinity-RV32 &nbsp;<code>RISC-V</code> <code>RTL-to-GDSII</code></h3>
       <p>
         <strong>3-stage RV32I processor</strong> (<code>IF</code> → <code>ID/EX</code> → <code>MEM/WB</code>) integrated with the Efabless Caravel wrapper and hardened through the OpenLane flow on the <strong>Sky130 PDK</strong>.
       </p>
@@ -46,34 +64,16 @@ I enjoy working at the intersection of **computer architecture**, **digital desi
   </tr>
   <tr>
     <td width="260" align="center" valign="middle">
-      <img src="./assets/cats/project-tiny-ai.svg" alt="Tiny AI on FPGA cat illustration with INT8 tensor grid" width="230" />
+      <img src="./assets/cats/project-tiny-ai.svg" alt="NPU Tiny AI on FPGA cat illustration with INT8 tensor grid" width="230" />
     </td>
     <td valign="top">
-      <h3>2. Tiny AI / FPGA Accelerator &nbsp;<code>AI Hardware</code> <code>Zynq-7020</code></h3>
+      <h3>3. NPU / Tiny AI FPGA Accelerator &nbsp;<code>AI Hardware</code> <code>Zynq-7020</code></h3>
       <p>
         Hardware-oriented neural inference experimentation on the <strong>Zynq-7000 (Zynq-7020)</strong> family using a <strong>PYNQ</strong> workflow.
       </p>
       <ul>
         <li><strong>Implemented / Experimented:</strong> Tiny transformer (~390K parameters), INT8-oriented hardware datapath, hardwired FSM-based RTL control</li>
         <li><strong>Architectural Exploration (Concept / Study):</strong> 16×16 MAC array (256 INT8 MACs/cycle), 128-bit microcoded ISA, BRAM-based KV cache, GQA, RoPE, SwiGLU, and RMSNorm</li>
-      </ul>
-      <p>
-        <em>Repository link pending — placeholder until public repo URL is assigned.</em>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="260" align="center" valign="middle">
-      <img src="./assets/cats/project-noc-mesh.svg" alt="NoC Multi-tile 2x2 mesh architecture cat illustration" width="230" />
-    </td>
-    <td valign="top">
-      <h3>3. NoC / Multi-tile SoC &nbsp;<code>SoC Architecture</code> <code>Interconnect</code></h3>
-      <p>
-        Ongoing architecture and RTL design work exploring scalable on-chip interconnects for multi-tile systems.
-      </p>
-      <ul>
-        <li><strong>Current Emulation:</strong> 2×2 mesh topology with 5-port (North / South / East / West / Local) router structure</li>
-        <li><strong>Ongoing Study &amp; Direction:</strong> Parametric N×N mesh scaling, 4×4 mesh evaluation, MESI cache-coherence protocol study, and write-back vs. write-through policy exploration</li>
       </ul>
       <p>
         <em>Repository link pending — placeholder until public repo URL is assigned.</em>
@@ -125,27 +125,9 @@ I enjoy working at the intersection of **computer architecture**, **digital desi
 <img src="./assets/banner/header-telemetry.svg" alt="03 GitHub Telemetry and Evolving Lab Cat" width="100%" />
 
 <div align="center">
-  <img src="./assets/cats/growing-code-cat.svg" alt="Growing code cat mascot driven by public GitHub commit count" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=dkolhe21&show_icons=true&bg_color=0B0F17&title_color=55DDF5&icon_color=FF9B42&text_color=E8EDF4&border_color=1E354E&hide_border=false" alt="GitHub Stats for dkolhe21" height="165" />
-      </td>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkolhe21&layout=compact&bg_color=0B0F17&title_color=55DDF5&text_color=E8EDF4&border_color=1E354E&hide_border=false" alt="Top Languages in dkolhe21 repositories" height="165" />
-      </td>
-    </tr>
-  </table>
+  <img src="./assets/cats/growing-code-cat.svg" alt="Growing silicon cat sitting beside an IC food bowl, driven by public GitHub commits" width="100%" />
   <p>
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=dkolhe21&background=0B0F17&border=1E354E&stroke=1E354E&ring=FF9B42&fire=FF9B42&currStreakNum=E8EDF4&sideNums=E8EDF4&currStreakLabel=55DDF5&sideLabels=8B98A8&dates=8B98A8" alt="GitHub Contribution Streak for dkolhe21" />
-  </p>
-  <p>
-    <sub><em>Note: GitHub language statistics reflect public repository file composition and do not directly measure engineering proficiency.</em></sub>
   </p>
 </div>
 

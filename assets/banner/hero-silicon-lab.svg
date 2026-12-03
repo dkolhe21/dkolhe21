@@ -55,24 +55,30 @@
   <circle cx="170" cy="160" r="145" fill="url(#coreHalo)"/>
   <circle cx="910" cy="168" r="130" fill="url(#catAura)"/>
 
-  <!-- Background PCB / Silicon Traces -->
+  <!-- Background PCB / Silicon Traces radiating OUT from the chip -->
   <g stroke="#1E354E" stroke-width="1.5" fill="none" stroke-linecap="round">
-    <path d="M 40 60 H 120 L 145 85 H 280"/>
-    <path d="M 40 260 H 140 L 165 235 H 330"/>
-    <path d="M 320 45 H 520 L 545 70 H 780"/>
-    <path d="M 320 275 H 640 L 665 250 H 830"/>
-    <path d="M 990 70 H 1120 L 1145 95 V 225 L 1120 250 H 1000"/>
+    <path d="M 162 70 V 45 H 520 L 545 70 H 780"/>
+    <path d="M 252 138 H 280 L 305 112 H 420"/>
+    <path d="M 252 186 H 290 L 320 275 H 640 L 665 250 H 830"/>
+    <path d="M 72 138 H 40 L 20 118"/>
+    <path d="M 72 186 H 40 L 20 206"/>
   </g>
 
-  <!-- Animated Signal Packets on Traces -->
+  <!-- Animated Signal Packets flowing OUT from the chip pins -->
   <circle r="3" fill="#55DDF5">
-    <animateMotion dur="5.2s" repeatCount="indefinite" path="M 40 60 H 120 L 145 85 H 280"/>
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 162 70 V 45 H 520 L 545 70 H 780"/>
   </circle>
   <circle r="2.8" fill="#FF9B42">
-    <animateMotion dur="6.4s" repeatCount="indefinite" path="M 320 275 H 640 L 665 250 H 830"/>
+    <animateMotion dur="4.8s" repeatCount="indefinite" path="M 252 186 H 290 L 320 275 H 640 L 665 250 H 830"/>
   </circle>
-  <circle r="3" fill="#55DDF5">
-    <animateMotion dur="5.8s" repeatCount="indefinite" path="M 320 45 H 520 L 545 70 H 780"/>
+  <circle r="2.6" fill="#55DDF5">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 252 138 H 280 L 305 112 H 420"/>
+  </circle>
+  <circle r="2.6" fill="#FF9B42">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 72 138 H 40 L 20 118"/>
+  </circle>
+  <circle r="2.6" fill="#55DDF5">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 72 186 H 40 L 20 206"/>
   </circle>
 
   <!-- Left Silicon Die / Processor Core -->

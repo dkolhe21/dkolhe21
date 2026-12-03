@@ -86,13 +86,11 @@ def simulate_physics_hunt(
     trajectory: list[tuple[float, float, float]] = []
     eat_frames: dict[int, int] = {}
 
-    max_frames = 360
+    max_frames = 900
     current_target = remaining.pop(0) if remaining else None
 
     for frame in range(max_frames):
-        # Record position & heading
-        heading = math.degrees(math.atan2(vy, vx))
-        trajectory.append((px, py, heading))
+        trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
 
         if current_target is not None:
             tx, ty, _ = targets[current_target]
@@ -100,13 +98,14 @@ def simulate_physics_hunt(
             dy = ty - py
             dist = math.hypot(dx, dy)
 
-            if dist <= 8.5:
-                # Exact physical collision!
-                eat_frames[current_target] = frame
+            if dist <= 10.0:
+                # Snap to exact chip center on collision so SVG arc-length matches 1:1
+                px, py = tx, ty
+                trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
+                eat_frames[current_target] = len(trajectory) - 1
                 current_target = remaining.pop(0) if remaining else None
-                if current_target is None and frame > 40:
-                    # Add a short victory coast after eating the last chip
-                    for extra in range(18):
+                if current_target is None:
+                    for _ in range(14):
                         px = max(xmin, min(xmax, px + vx))
                         py = max(ymin, min(ymax, py + vy))
                         if px <= xmin or px >= xmax:
@@ -116,14 +115,13 @@ def simulate_physics_hunt(
                         trajectory.append((px, py, math.degrees(math.atan2(vy, vx))))
                     break
             else:
-                # Smooth steering force + subtle random turbulence
-                steer = 1.45
-                ax = (dx / dist) * steer + rng.uniform(-0.22, 0.22)
-                ay = (dy / dist) * steer + rng.uniform(-0.22, 0.22)
+                steer = 3.2
+                ax = (dx / dist) * steer + rng.uniform(-0.25, 0.25)
+                ay = (dy / dist) * steer + rng.uniform(-0.25, 0.25)
                 vx += ax
                 vy += ay
                 spd = math.hypot(vx, vy)
-                target_spd = 7.4 if dist > 35 else 6.0
+                target_spd = 7.5 if dist > 28 else 5.5
                 if spd > 0:
                     vx = (vx / spd) * target_spd
                     vy = (vy / spd) * target_spd
@@ -189,16 +187,23 @@ def build_grid_and_hunter(
 
     bounds = (ox - 4, oy - 4, ox + 52 * step_x + 4, oy + 6 * step_y + 4)
     seed_key = f"{commits}:{len(targets)}:{last_active_date}"
-    trajectory, eat_frames, total_frames = simulate_physics_hunt(targets, bounds, seed_key)
-    loop_dur = round(max(8.0, total_frames * 0.045), 1)
+    trajectory, eat_frames, _ = simulate_physics_hunt(targets, bounds, seed_key)
+    assert len(eat_frames) == len(targets), f"Missed chips: {len(targets) - len(eat_frames)}"
 
-    # Render active IC chips with exact collision-synchronized eat + flash burst
+    # Compute cumulative arc-length so chip eat keyTimes match SVG animateMotion 1:1
+    cum_arc = [0.0]
+    for k in range(1, len(trajectory)):
+        cum_arc.append(cum_arc[-1] + math.hypot(trajectory[k][0] - trajectory[k - 1][0], trajectory[k][1] - trajectory[k - 1][1]))
+    total_arc = max(1.0, cum_arc[-1])
+    loop_dur = round(max(8.0, total_arc / 145.0), 1)
+
+    # Render active IC chips with exact arc-length collision timing
     for i, (cx, cy, lvl) in enumerate(targets):
         color = "#55DDF5" if lvl <= 2 else "#FF9B42"
         f_eat = eat_frames.get(i)
         if f_eat is not None:
-            t_pre = max(0.001, round((f_eat - 1) / total_frames, 4))
-            t_hit = min(0.985, round(f_eat / total_frames, 4))
+            t_hit = min(0.985, max(0.005, round(cum_arc[f_eat] / total_arc, 4)))
+            t_pre = max(0.001, round(t_hit - 0.004, 4))
             t_rst = 0.992
             anim_op = (
                 f'<animate attributeName="opacity" values="1;1;0.1;0.1;1" '
@@ -224,12 +229,7 @@ def build_grid_and_hunter(
             f'</g>{burst}'
         )
 
-    # Sample trajectory every 2nd frame for smooth, compact SVG animation
-    sampled = trajectory[::2]
-    if trajectory[-1] != sampled[-1]:
-        sampled.append(trajectory[-1])
-
-    path_d = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y, _ in sampled)
+    path_d = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y, _ in trajectory)
 
     rocket_cat_svg = f"""
   <g>
